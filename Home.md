@@ -12,3 +12,4 @@ The meta-metamodel for the FunctionalType domain. You can design metamodels in t
 Notes
 * not implemented: Action
 * currently "description" is also an attribute that is 'expected' with every object
+* Disclaimer: Since all data is in the Graph Database, changing or damaging the FunctionalType data (it can be edited) or starting with an empty database will result in a errors. The front-end depends on at least the "FunctionalType" domain and the base-queries to be there.
